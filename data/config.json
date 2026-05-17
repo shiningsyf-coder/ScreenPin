@@ -1,0 +1,8 @@
+{
+  "hotkey": "ctrl+shift+a",
+  "save_dir": "captures",
+  "auto_save": false,
+  "default_opacity": 1.0,
+  "launch_on_startup": false,
+  "play_sound": false
+}
